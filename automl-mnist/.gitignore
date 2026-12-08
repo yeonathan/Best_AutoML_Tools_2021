@@ -1,0 +1,5 @@
+.cache/
+.venv/
+executions/
+__pycache__/
+.ipynb_checkpoints/

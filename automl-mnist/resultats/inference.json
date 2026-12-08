@@ -1,0 +1,18 @@
+{
+  "indice_test": 0,
+  "chiffre_reel": 7,
+  "top_3": [
+    {
+      "chiffre": 7,
+      "score": 0.9998763799667358
+    },
+    {
+      "chiffre": 9,
+      "score": 6.73311878927052e-05
+    },
+    {
+      "chiffre": 3,
+      "score": 3.3471224014647305e-05
+    }
+  ]
+}

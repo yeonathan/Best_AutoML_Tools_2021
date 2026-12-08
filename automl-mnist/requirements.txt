@@ -1,0 +1,10 @@
+autokeras==3.0.0
+tensorflow==2.20.0
+keras==3.16.0
+keras-tuner==1.4.8
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
+pillow>=10
+jupyterlab>=4,<5
+ipykernel>=6
